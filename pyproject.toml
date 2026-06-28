@@ -1,0 +1,19 @@
+[project]
+name = "robyn-api-plugin-way"
+version = "0.1.0"
+description = "A plugin architecture example for a Robyn API"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "robyn>=0.59",
+    "httpx>=0.27",
+]
+
+[dependency-groups]
+dev = [
+    "ty>=0.0.1",
+]
+
+# Flat scripts, not an installable package: tell uv to manage deps only.
+[tool.uv]
+package = false
